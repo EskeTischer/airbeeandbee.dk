@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<!-- Fortæller browseren at det er en moderne HTML5-side -->
+<html lang="da">
+
+<head>
+    <!-- <head> indeholder information OM siden. Det vises ikke direkte. -->
+    <meta charset="UTF-8">  <!-- Gør at æ, ø og å virker -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">  <!-- Pæn på mobil -->
+    <title>AirBee and Bee</title>  <!-- Teksten i browserens fane -->
+    <link rel="stylesheet" href="style.css">  <!-- Henter designet fra style.css -->
+</head>
+
+<body>
+    <!-- <body> er alt det man kan SE på siden. Den er delt i to: menu + indhold -->
+    <!-- ========== VENSTRE SIDE: MENUEN ========== -->
+    <nav class="menu">
+        <div class="logo">AirBee and Bee</div>
+
+        <!-- <ul> er en liste, og hvert <li> er ét punkt i listen -->
+        <ul>
+            <!-- <a> er et link. href siger hvor linket går hen. "#" betyder "ingen steder endnu" -->
+            <li><a href="index.html">Forside</a></li>
+            <li><a href="about_me.html" class="aktiv">Om mig</a></li>
+            <li><a href="#">Mine projekter</a></li>
+            <li><a href="#">Billeder</a></li>
+            <li><a href="#">Kontakt</a></li>
+        </ul>
+    </nav>
+
+    <!-- ========== HØJRE SIDE: INDHOLDET ========== -->
+    <main class="indhold">
+        <h1>My name is Eske</h1>
+
+        <p>
+            I am a 11-year-old boy who likes anything to do with sience and tech.
+            I love to build things. Becouse i have a workshop in my basement, I can build almost anything. 
+            I have built a lot of things, a robot and a lot of other things.
+            I also like to play computer games, but I also like to play outside with my friends.
+        </p>
+
+        <!--
+            <h2>En underoverskrift</h2>
+
+            <p>
+                Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore
+                eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident,
+                sunt in culpa qui officia deserunt mollit anim id est laborum.
+            </p>
+            -->
+        <!-- En "boks" der fremhæver noget tekst -->
+        <div class="boks">
+            <h3>For gamers</h3>
+            <p>
+                I like to create games on the platform scratch. I have created a lot of games here is
+                an example of one of my games: 
+                <a href="https://scratch.mit.edu/projects/101168295/" target="_blank">Scratch Cat Run</a>
+            </p>
+
+        </div>
+        <!--
+        <h2>Endnu en overskrift</h2>
+
+        <p>
+            Curabitur pretium tincidunt lacus. Nulla gravida orci a odio. Nullam varius,
+            turpis et commodo pharetra, est eros bibendum elit, nec luctus magna felis
+            sollicitudin mauris. Integer in mauris eu nibh euismod gravida.
+        </p>
+
+        -->
+    </main>
+
+</body>
+</html>
