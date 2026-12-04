@@ -1,0 +1,88 @@
+/* ==========================================================
+   style.css – designet til Eskes hjemmeside
+   CSS bestemmer hvordan HTML'en SER UD (farver, størrelser, placering).
+   Opbygning:   vælger { egenskab: værdi; }
+   .navn  = vælger alle elementer med class="navn"
+   ========================================================== */
+
+
+/* ---------- Hele siden ---------- */
+body {
+    margin: 0; /* Fjerner browserens standard-kant rundt om siden */
+    font-family: Arial, sans-serif; /* Skrifttype */
+    display: flex; /* FLEXBOX: lægger menu og indhold VED SIDEN AF hinanden */
+    height: 100vh; /* Siden fylder hele skærmens højde (vh = viewport height) */
+}
+
+
+/* ---------- Venstre side: menuen ---------- */
+.menu {
+    width: 240px; /* Menuen har en fast bredde */
+    background-color: #1e1e2e; /* Mørk baggrund */
+    color: white; /* Hvid tekst */
+    padding: 20px; /* Luft indeni menuen */
+    overflow-y: auto; /* Scrollbar hvis der kommer mange menupunkter */
+}
+
+.logo {
+    font-size: 22px;
+    font-weight: bold;
+    margin-bottom: 30px; /* Afstand ned til menupunkterne */
+}
+
+/* Listen i menuen */
+.menu ul {
+    list-style: none; /* Fjerner prikkerne foran punkterne */
+    margin: 0;
+    padding: 0;
+}
+
+/* Hvert link i menuen */
+.menu a {
+    display: block; /* Gør hele rækken klikbar, ikke kun teksten */
+    color: #cdd6f4; /* Lys grå tekst */
+    text-decoration: none; /* Fjerner understregning */
+    padding: 10px 14px; /* Luft: 10px top/bund, 14px venstre/højre */
+    margin-bottom: 4px;
+    border-radius: 8px; /* Runde hjørner */
+}
+
+    /* :hover = når musen er over linket */
+    .menu a:hover {
+        background-color: #313244;
+    }
+
+    /* Det menupunkt man er på lige nu */
+    .menu a.aktiv {
+        background-color: #45475a;
+        color: white;
+    }
+
+
+/* ---------- Højre side: indholdet ---------- */
+.indhold {
+    flex: 1; /* Tag ALT den resterende plads (resten af skærmen) */
+    background-color: #f5f5f7; /* Lys baggrund */
+    color: #222; /* Mørk tekst */
+    padding: 40px; /* Luft rundt om teksten */
+    overflow-y: auto; /* Kun indholdet scroller – menuen bliver stående */
+}
+
+    .indhold h1 {
+        margin-top: 0;
+    }
+
+    .indhold p {
+        line-height: 1.6; /* Lidt mere luft mellem linjerne = lettere at læse */
+        max-width: 750px; /* Linjerne bliver ikke alt for lange på brede skærme */
+    }
+
+/* Boksen der fremhæver tekst */
+.boks {
+    background-color: white;
+    border-left: 5px solid #89b4fa; /* Blå streg i venstre side */
+    border-radius: 8px;
+    padding: 16px 20px;
+    max-width: 710px;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1); /* Svag skygge */
+}
