@@ -1,11 +1,64 @@
-<html>
+<!DOCTYPE html>
+<!-- Fortæller browseren at det er en moderne HTML5-side -->
+<html lang="da">
+
 <head>
-	<title>Air Bee & Bee - by Eske Tischer </title>
+    <!-- <head> indeholder information OM siden. Det vises ikke direkte. -->
+    <meta charset="UTF-8">  <!-- Gør at æ, ø og å virker -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">  <!-- Pæn på mobil -->
+    <title>Eskes hjemmeside</title>  <!-- Teksten i browserens fane -->
+    <link rel="stylesheet" href="style.css">  <!-- Henter designet fra style.css -->
 </head>
+
 <body>
-	<h1>Building a Home for Local Insects</h1>
-	<h2>Last update 13/08/26</h2>
-	<p>If you'd like to give the insects in your garden a bit of a helping hand, an insect hotel is a fairly simple project that might make a real difference. It's nothing fancy, but here's roughly how you could go about it.</p>
-	<p>To make an insect hotel, you'll want to get hold of a few small logs (picture: small logs), some bark, and other bio-material — leaves, hay, and straw work reasonably well. You'll want to drill some holes in the small logs, perhaps around 10-15 cm deep, with widths somewhere between 3-12 mm. It's probably best to drill most of the holes at about 6-7 mm wide, roughly 10 cm deep. It might be a good idea to avoid pressure-treated wood for the holes themselves. The house itself, on the other hand, should be fine made from pressure-treated wood.</p>
+    <!-- <body> er alt det man kan SE på siden. Den er delt i to: menu + indhold -->
+    <!-- ========== VENSTRE SIDE: MENUEN ========== -->
+    <nav class="menu">
+        <div class="logo">Eskes side</div>
+
+        <!-- <ul> er en liste, og hvert <li> er ét punkt i listen -->
+        <ul>
+            <!-- <a> er et link. href siger hvor linket går hen. "#" betyder "ingen steder endnu" -->
+            <li><a href="#" class="aktiv">Forside</a></li>
+            <li><a href="#">Om mig</a></li>
+            <li><a href="#">Mine projekter</a></li>
+            <li><a href="#">Billeder</a></li>
+            <li><a href="#">Kontakt</a></li>
+        </ul>
+    </nav>
+
+    <!-- ========== HØJRE SIDE: INDHOLDET ========== -->
+    <main class="indhold">
+        <h1>Velkommen til min hjemmeside</h1>
+
+        <p>
+            Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod
+            tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam,
+            quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.
+        </p>
+
+        <h2>En underoverskrift</h2>
+
+        <p>
+            Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore
+            eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident,
+            sunt in culpa qui officia deserunt mollit anim id est laborum.
+        </p>
+
+        <!-- En "boks" der fremhæver noget tekst -->
+        <div class="boks">
+            <h3>En boks</h3>
+            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+        </div>
+
+        <h2>Endnu en overskrift</h2>
+
+        <p>
+            Curabitur pretium tincidunt lacus. Nulla gravida orci a odio. Nullam varius,
+            turpis et commodo pharetra, est eros bibendum elit, nec luctus magna felis
+            sollicitudin mauris. Integer in mauris eu nibh euismod gravida.
+        </p>
+    </main>
+
 </body>
 </html>
