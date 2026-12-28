@@ -12,6 +12,7 @@ body {
     font-family: Arial, sans-serif; /* Skrifttype */
     display: flex; /* FLEXBOX: lægger menu og indhold VED SIDEN AF hinanden */
     height: 100vh; /* Siden fylder hele skærmens højde (vh = viewport height) */
+    height: 100dvh;
 }
 
 
@@ -24,6 +25,7 @@ body {
     overflow-y: auto; /* Scrollbar hvis der kommer mange menupunkter */
     flex-shrink: 0;
     min-height: 100vh;
+    height: 100dvh;
 }
 
 /* .sidebar {
@@ -145,6 +147,7 @@ body {
         top: 0;
         left: 0;
         height: 100vh;
+        height: 100dvh;
         width: 260px;
         z-index: 1000;
         transform: translateX(-100%); /* Skubber menuen 100% ud til venstre */
@@ -173,6 +176,7 @@ body {
         left: 0;
         width: 100vw;
         height: 100vh;
+        height: 100dvh;
         background: rgba(0, 0, 0, 0.5);
         z-index: 999;
     }
