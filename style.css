@@ -22,7 +22,17 @@ body {
     color: white; /* Hvid tekst */
     padding: 20px; /* Luft indeni menuen */
     overflow-y: auto; /* Scrollbar hvis der kommer mange menupunkter */
+    flex-shrink: 0;
+    min-height: 100vh;
 }
+
+/* .sidebar {
+    width: 250px;
+    flex-shrink: 0;
+    background: #f4f4f4;
+    padding: 20px;
+    
+}*/
 
 .logo {
     font-size: 22px;
@@ -59,13 +69,25 @@ body {
     }
 
 
+
+
+
+/* Skjul mobil-knapper på desktop */
+.menu-btn, .close-btn, .menu-overlay {
+    display: none;
+}
+
+
 /* ---------- Højre side: indholdet ---------- */
 .indhold {
-    flex: 1; /* Tag ALT den resterende plads (resten af skærmen) */
     background-color: #f5f5f7; /* Lys baggrund */
     color: #222; /* Mørk tekst */
     padding: 40px; /* Luft rundt om teksten */
     overflow-y: auto; /* Kun indholdet scroller – menuen bliver stående */
+    flex: 1; /* Tag ALT den resterende plads (resten af skærmen) */
+    flex-grow: 1;
+    padding: 20px;
+    max-width: 800px;
 }
 
     .indhold h1 {
@@ -76,6 +98,11 @@ body {
         line-height: 1.6; /* Lidt mere luft mellem linjerne = lettere at læse */
         max-width: 750px; /* Linjerne bliver ikke alt for lange på brede skærme */
     }
+
+/* Skjul selve checkboxen altid */
+.menu-checkbox {
+    display: none;
+}
 
 /* Boksen der fremhæver tekst */
 .boks {
@@ -92,4 +119,61 @@ body {
     border-radius: 8px;
     max-width: 710px;
     box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1); /* Svag skygge */
+}
+
+/* --- MOBIL LAYOUT (Portrait mode / under 768px) --- */
+@media (max-width: 768px) {
+    body {
+        display: block; /* Fjern side-om-side layout */
+    }
+
+    /* Vis hamburger-knappen øverst */
+    .menu-btn {
+        display: inline-block;
+        padding: 12px 16px;
+        margin: 10px;
+        background: #333;
+        color: #fff;
+        border-radius: 6px;
+        cursor: pointer;
+        font-weight: bold;
+    }
+
+    /* Skjul menuen ude til venstre uden for skærmen */
+    .menu {
+        position: fixed;
+        top: 0;
+        left: 0;
+        height: 100vh;
+        width: 260px;
+        z-index: 1000;
+        transform: translateX(-100%); /* Skubber menuen 100% ud til venstre */
+        transition: transform 0.3s ease; /* Glidende animation */
+        box-shadow: 2px 0 10px rgba(0,0,0,0.2);
+    }
+
+    .close-btn {
+        display: block;
+        text-align: right;
+        font-size: 18px;
+        margin-bottom: 20px;
+        cursor: pointer;
+    }
+
+    /* Når checkboxen er klikket (menuen er åben), trækkes menuen ind */
+    .menu-checkbox:checked ~ .menu {
+        transform: translateX(0);
+    }
+
+    /* Mørk baggrund over resten af siden, når menuen er åben */
+    .menu-checkbox:checked ~ .menu-overlay {
+        display: block;
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 100vw;
+        height: 100vh;
+        background: rgba(0, 0, 0, 0.5);
+        z-index: 999;
+    }
 }

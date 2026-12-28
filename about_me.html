@@ -13,19 +13,28 @@
 <body>
     <!-- <body> er alt det man kan SE på siden. Den er delt i to: menu + indhold -->
     <!-- ========== VENSTRE SIDE: MENUEN ========== -->
-    <nav class="menu">
+    <!-- Mobil-knap til at åbne menuen (vises kun på mobil) -->
+    <input type="checkbox" id="menu-toggle" class="menu-checkbox">
+    <label for="menu-toggle" class="menu-btn">☰ Menu</label>
+
+    <!-- Mørk baggrund når menuen er åben (klik her for at lukke igen) -->
+    <label for="menu-toggle" class="menu-overlay"></label>
+
+    <!-- Din venstre menu -->
+    <aside class="menu">
+        <label for="menu-toggle" class="close-btn">✕ Luk</label>
         <div class="logo">AirBee and Bee</div>
 
         <!-- <ul> er en liste, og hvert <li> er ét punkt i listen -->
         <ul>
             <!-- <a> er et link. href siger hvor linket går hen. "#" betyder "ingen steder endnu" -->
-            <li><a href="index.html">Forside</a></li>
-            <li><a href="about_me.html" class="aktiv">Om mig</a></li>
+            <li><a href="index.html" class="aktiv">Forside</a></li>
+            <li><a href="about_me.html">Om mig</a></li>
             <li><a href="#">Mine projekter</a></li>
             <li><a href="#">Billeder</a></li>
             <li><a href="#">Kontakt</a></li>
         </ul>
-    </nav>
+    </aside>
 
     <!-- ========== HØJRE SIDE: INDHOLDET ========== -->
     <main class="indhold">
@@ -33,7 +42,7 @@
 
         <p>
             I am a 11-year-old boy who likes anything to do with sience and tech.
-            I love to build things. Becouse i have a workshop in my basement, I can build almost anything. 
+            I love to build things. Becouse i have a workshop in my basement, I can build almost anything.
             I have built a lot of things, a robot and a lot of other things.
             I also like to play computer games, but I also like to play outside with my friends.
         </p>
@@ -54,7 +63,7 @@
                 I like to create games on the platform scratch. I have created a lot of games here is
                 an example of one of my games:
                 <br />
-                <iframe src="https://scratch.mit.edu/projects/1375968866/embed" allowtransparency="true" 
+                <iframe src="https://scratch.mit.edu/projects/1375968866/embed" allowtransparency="true"
                         width="485" height="402" frameborder="0" scrolling="no" allowfullscreen>
                 </iframe>
                 <!--a href="https://scratch.mit.edu/projects/101168295/" target="_blank">Scratch Cat Run</!-->
